@@ -186,7 +186,13 @@ export const stats = [
   { value: '7', label: 'Product ranges available' },
 ]
 
-export const brands = ['Dr. Fixit', 'Sika', 'MYK Arment', 'BASF']
+// Official brand logos (Sika and BASF as vector files, Dr. Fixit from Pidilite, MYK Arment from mykarment.com)
+export const brands = [
+  { name: 'Dr. Fixit', logo: '/images/brands/dr-fixit.png', w: 559, h: 321 },
+  { name: 'Sika', logo: '/images/brands/sika.svg', w: 93, h: 80 },
+  { name: 'MYK Arment', logo: '/images/brands/myk-arment.png', w: 900, h: 270 },
+  { name: 'BASF', logo: '/images/brands/basf.svg', w: 213, h: 77 },
+]
 
 export const productRanges = [
   { icon: '🛡️', title: 'Waterproofing Products', text: 'Roof, wall, basement, bathroom and tank waterproofing systems.' },

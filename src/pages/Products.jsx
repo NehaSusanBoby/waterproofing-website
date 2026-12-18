@@ -1,4 +1,5 @@
-import { brands, productRanges } from '../data/site.js'
+import { productRanges } from '../data/site.js'
+import BrandLogos from '../components/BrandLogos.jsx'
 import usePageTitle from '../hooks/usePageTitle.js'
 import PageHeader from '../components/PageHeader.jsx'
 import CtaBanner from '../components/sections/CtaBanner.jsx'
@@ -41,9 +42,7 @@ export default function Products() {
             <span className="eyebrow" data-reveal>Our brands</span>
             <h2 data-reveal>Authorised dealers of trusted names.</h2>
           </div>
-          <ul className="brands" data-reveal="stagger">
-            {brands.map((b) => <li key={b}>{b}</li>)}
-          </ul>
+          <BrandLogos />
         </div>
       </section>
       <CtaBanner title="Not sure which product you need?" text="Get free guidance and information — call or WhatsApp us." />

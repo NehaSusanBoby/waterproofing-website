@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { brands } from '../../data/site.js'
+import BrandLogos from '../BrandLogos.jsx'
 import SplitText from '../fx/SplitText.jsx'
 
 export default function Brands({ showLink = true }) {
@@ -13,9 +13,7 @@ export default function Brands({ showLink = true }) {
             Dealers in cement, bricks and construction chemicals from India’s leading brands.
           </p>
         </div>
-        <ul className="brands" data-reveal="stagger">
-          {brands.map((b) => <li key={b}>{b}</li>)}
-        </ul>
+        <BrandLogos />
         {showLink && (
           <div className="center mt" data-reveal>
             <Link to="/products" className="btn">View Products</Link>

@@ -404,8 +404,14 @@ img { max-width: 100%; display: block; }
 .duo__text .checklist { margin: 20px 0 28px; }
 .banner-img { margin: 0; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--border); background: #fff; }
 .banner-img img { width: 100%; height: auto; }
-.brands { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 36px; }
-.brands li { padding: 14px 28px; border-radius: 999px; background: #fff; border: 1px solid var(--border); font: 800 1.05rem var(--font-head); color: var(--navy); box-shadow: 0 8px 20px rgba(4, 21, 63, 0.06); }
+.brands { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 980px; margin: 36px auto 0; }
+.brands__item {
+  display: grid; place-items: center; height: 150px; padding: 22px 26px; border-radius: var(--radius);
+  background: #fff; border: 1px solid var(--border); box-shadow: 0 8px 20px rgba(4, 21, 63, 0.06);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}
+.brands__item:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(4, 21, 63, 0.12); }
+.brands__item img { display: block; width: 100%; height: 90px; object-fit: contain; }
 .feature .card__icon { margin-bottom: 16px; }
 .section--alt .feature, .feature { border: 1px solid var(--border); }
 
@@ -593,6 +599,9 @@ img.detail__img[src$="logo-full.jpg"] { object-fit: contain; max-height: 120px; 
   .container { padding-left: 16px; padding-right: 16px; }
   .stats__grid { grid-template-columns: 1fr; gap: 40px; }
   .footer__grid { grid-template-columns: 1fr; }
+  .brands { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .brands__item { height: 120px; padding: 16px; }
+  .brands__item img { height: 72px; }
   .hold-btn { padding: 20px 28px; font-size: 1rem; }
   .waves { height: 60px; }
 }
