@@ -7,9 +7,10 @@ const track = (e) => {
   e.currentTarget.style.setProperty('--my', `${e.clientY - r.top}px`)
 }
 
-export default function ServiceCard({ id, icon, title, description }) {
+export default function ServiceCard({ id, icon, image, title, description }) {
   return (
     <Link to={`/services/${id}`} className="card" onPointerMove={track}>
+      {image && <img className="card__img" src={image} alt="" loading="lazy" />}
       <span className="card__icon" aria-hidden="true">{icon}</span>
       <h3>{title}</h3>
       <p>{description}</p>

@@ -33,7 +33,7 @@ export default function Navbar() {
     <header className={cls}>
       <div className="container navbar__inner">
         <Link to="/" className="navbar__brand" onClick={close}>
-          <span className="navbar__mark" aria-hidden="true">💧</span>
+          <img src="/images/logo-mark.png" alt="" className="navbar__mark" width="40" height="40" />
           {site.name}
         </Link>
         <button

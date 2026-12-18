@@ -1,5 +1,5 @@
 import { useNavigate } from 'react-router-dom'
-import { site } from '../../data/site.js'
+import { site, tel } from '../../data/site.js'
 import HoldButton from '../fx/HoldButton.jsx'
 import SplitText from '../fx/SplitText.jsx'
 import Waves from '../fx/Waves.jsx'
@@ -23,7 +23,7 @@ export default function HoldCta() {
           <p className="hold-cta__hint">Press and hold, or hold Space</p>
         </div>
         <p className="hold-cta__alt" data-reveal>
-          or call <a href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a>
+          or call <a href={tel(site.phone)}>{site.phone}</a>
         </p>
       </div>
     </section>
