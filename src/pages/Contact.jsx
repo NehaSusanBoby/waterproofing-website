@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { site, services, tel } from '../data/site.js'
+import { site, services, tel, whatsappLink } from '../data/site.js'
 import usePageTitle from '../hooks/usePageTitle.js'
 import PageHeader from '../components/PageHeader.jsx'
 
@@ -23,7 +23,7 @@ export default function Contact() {
     ]
       .filter(Boolean)
       .join('\n')
-    window.open(`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener')
+    window.open(whatsappLink(text), '_blank', 'noopener')
     setSent(true)
   }
 
@@ -42,7 +42,7 @@ export default function Contact() {
               </li>
               <li>
                 <strong>WhatsApp:</strong>{' '}
-                <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener noreferrer">{site.phone}</a>
+                <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">{site.phone}</a>
               </li>
               <li><strong>Email:</strong> <a href={`mailto:${site.email}`}>{site.email}</a></li>
               <li><strong>Address:</strong> {site.address}</li>

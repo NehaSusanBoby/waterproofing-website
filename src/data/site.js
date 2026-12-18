@@ -12,12 +12,17 @@ export const site = {
   phone: '+91 94477 64490',
   phone2: '+91 97449 98206',
   whatsapp: '919447764490', // country code + number, no spaces or +
+  whatsappMessage: 'Hello PK Tradings, I would like to know more about your waterproofing services and products.',
   email: 'pktradingsklm@gmail.com',
   address: 'XXV 299, Putheeckal Buildings, New MA College Road, Kothamangalam, Kerala 686691',
   mapQuery: 'Putheeckal Buildings, New MA College Road, Kothamangalam, Kerala 686691',
 }
 
 export const tel = (n) => `tel:${n.replace(/\s/g, '')}`
+
+// WhatsApp chat link with a message already typed in (the default greeting unless one is given)
+export const whatsappLink = (text = site.whatsappMessage) =>
+  `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`
 
 export const navLinks = [
   { to: '/', label: 'Home' },
