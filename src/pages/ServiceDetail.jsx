@@ -20,15 +20,21 @@ export default function ServiceDetail() {
       <section className="section">
         <div className="container detail" data-reveal="stagger">
           <div className="detail__main">
+            <img className="detail__img" src={service.image} alt={service.title} />
             <h2>Overview</h2>
             <p>{service.details}</p>
+            <p>{service.extra}</p>
+            <h3>Where we apply it</h3>
+            <ul className="tags">
+              {service.areas.map((a) => <li key={a}>{a}</li>)}
+            </ul>
             <h3>Benefits</h3>
             <ul className="checklist">
               {service.benefits.map((b) => (
                 <li key={b}>{b}</li>
               ))}
             </ul>
-            <Link to="/contact" className="btn">Get a Free Quote</Link>
+            <Link to="/contact" className="btn">Get Free Guidance</Link>
           </div>
           <aside className="detail__aside">
             <h3>Other Services</h3>

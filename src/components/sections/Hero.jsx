@@ -58,7 +58,7 @@ export default function Hero() {
       <RainCanvas shield />
       <div className="container hero__grid">
         <div className="hero__content">
-          <span className="eyebrow eyebrow--light hero__fade">Waterproofing experts · Kothamangalam</span>
+          <span className="eyebrow eyebrow--light hero__fade">Since 2006 · Kothamangalam, Kerala</span>
           <SplitText as="h1" intro delay={0.3} text="Keep every drop *outside* where it belongs." />
           <p className="hero__lead hero__fade">{site.intro}</p>
           <div className="hero__actions hero__fade">
